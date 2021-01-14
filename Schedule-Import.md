@@ -7,7 +7,9 @@ This is an example schedule:
 0,1598462799,Red1,Red2,Red3,Blue1,Blue2,Blue3
 1,1598462799,Team1,Team2,Team3,Team4,Team5,Team6
 2,1598462799,Team2,Team3,Team5,Team4,Team6,Team7
-....
+
+...
+
 ```
 The columns are as follows:
 
