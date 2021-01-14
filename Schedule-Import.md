@@ -2,6 +2,8 @@
 
 xRC Tournament uses a modified version of the schedule generated from MatchMaker by IdleLoop software, in a CSV format.
 
+The format is the same for qualification and playoff matches.
+
 This is an example schedule:
 ```
 0,1598462799,Red1,Red2,Red3,Blue1,Blue2,Blue3
